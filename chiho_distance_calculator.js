@@ -108,6 +108,19 @@
     return t.includes('課題');
   }
 
+  /** 判斷是否為歌曲類獎勵（楽曲、解禁楽曲、課題曲、パーフェクトチャレンジ楽曲、譜面等） */
+  function isSongReward(type) {
+    if (!type) return false;
+    const t = type.toLowerCase();
+    return t.includes('曲') || t.includes('譜面') || t.includes('課題') || t.includes('パーフェクトチャレンジ');
+  }
+
+  /** 產生 YouTube 搜尋連結（maimai <song>） */
+  function getYoutubeSearchUrl(songName) {
+    const cleanName = (songName || '').replace(/\s*[（(](?:DX|でらっくす|スタンダード|宴)?譜面[）)]\s*$/i, '').trim();
+    return `https://www.youtube.com/results?search_query=${encodeURIComponent(`maimai ${cleanName || songName}`)}`;
+  }
+
   function escapeHtml(str) {
     return str
       .replace(/&/g, '&amp;')
@@ -1005,13 +1018,17 @@
       const remT = isDone ? '<span style="color:#22c55e;font-weight:600;font-size:11px;">已達成</span>'
         : `<a href="${chihoCalcUrl}" target="_blank" style="color:${isNext ? '#fbbf24' : '#94a3b8'};font-weight:${isNext ? '600' : '400'};font-size:${isNext ? '13px' : '11px'};text-decoration:none;" onmouseover="this.style.textDecoration='underline'" onmouseout="this.style.textDecoration='none'">${rem.toLocaleString()} km</a>`;
       const typeLabel = r.type ? `${escapeHtml(r.type)} ` : '';
+      const isSong = isSongReward(r.type);
+      const nameHtml = isSong
+        ? `<span style="font-size:12px; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1;"><a href="${getYoutubeSearchUrl(r.name)}" target="_blank" rel="noopener noreferrer" style="color:#e2e8f0; text-decoration:none; cursor:pointer;" onmouseover="this.style.textDecoration='underline';this.style.color='#93c5fd'" onmouseout="this.style.textDecoration='none';this.style.color='#e2e8f0'" title="在 YouTube 搜尋：maimai ${escapeHtml(r.name)}">${escapeHtml(r.name)}</a></span>`
+        : `<span style="font-size:12px; color:#e2e8f0; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1;" title="${escapeHtml(r.name)}">${escapeHtml(r.name)}</span>`;
 
       h += `<div style="padding:8px 12px; background:${bg}; border-left:3px solid ${bl}; border-bottom:1px solid rgba(99,102,241,0.06); display:flex; align-items:center; gap:8px;">
         <span style="font-size:13px; width:20px; text-align:center;">${icon}</span>
         <div style="flex:1; min-width:0;">
           <div style="display:flex; align-items:baseline; gap:5px; margin-bottom:2px;">
             <span style="font-size:10px; color:#475569; width:24px;">No.${r.no || i + 1}</span>
-            <span style="font-size:12px; color:#e2e8f0; font-weight:500; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; flex:1;" title="${escapeHtml(r.name)}">${escapeHtml(r.name)}</span>
+            ${nameHtml}
             <span style="font-size:10px; color:#64748b; flex-shrink:0;">${typeLabel}@ ${r.cumulative.toLocaleString()} km</span>
           </div>
           <div style="height:3px; background:rgba(99,102,241,0.1); border-radius:2px; overflow:hidden;">
@@ -1034,6 +1051,15 @@
     const blocks = document.querySelectorAll('.see_through_area .basic_block');
     if (!blocks.length || !processedRewards.length) return;
 
+    // 清除先前綁定的 YouTube 連結狀態
+    blocks.forEach(block => {
+      delete block.dataset.chihoYtUrl;
+      if (block.dataset.chihoYtBound) {
+        block.style.cursor = '';
+        block.removeAttribute('title');
+      }
+    });
+
     for (let i = 0; i < processedRewards.length; i++) {
       const domIdx = wikiToDomMap ? wikiToDomMap[i] : i;
       if (domIdx === undefined || domIdx === -1 || domIdx >= blocks.length) {
@@ -1046,6 +1072,21 @@
 
       const r = processedRewards[i];
       const rem = r.cumulative - km;
+
+      // 歌曲類圖標點擊跳轉 YouTube 搜尋
+      if (isSongReward(r.type)) {
+        block.dataset.chihoYtUrl = getYoutubeSearchUrl(r.name);
+        block.style.cursor = 'pointer';
+        block.title = `點擊在 YouTube 搜尋：maimai ${r.name}`;
+        if (!block.dataset.chihoYtBound) {
+          block.dataset.chihoYtBound = '1';
+          block.addEventListener('click', (e) => {
+            if (e.target.closest('.chiho-dist-lbl')) return;
+            const url = block.dataset.chihoYtUrl;
+            if (url) window.open(url, '_blank', 'noopener,noreferrer');
+          });
+        }
+      }
 
       const lbl = document.createElement('div');
       lbl.className = 'chiho-dist-lbl';
