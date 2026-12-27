@@ -183,11 +183,11 @@ def parse_map(html, target, hash_val):
     if hash_val:
         try:
             decoded_hash = urllib.parse.unquote(hash_val)
-            el = soup.find(id=decoded_hash)
+            el = soup.find(id=hash_val) or soup.find(id=decoded_hash)
             if not el:
                 for tag in soup.find_all(True):
                     tag_id = tag.get('id', '')
-                    if tag_id and decoded_hash in tag_id:
+                    if tag_id and (hash_val in tag_id or decoded_hash in tag_id):
                         el = tag
                         break
             if el:
@@ -254,7 +254,7 @@ print(f"Extracted {len(chiho_map)} chihos.")
 # 按 base URL 分組以減少 HTTP 請求
 grouped = {}
 for name, url in chiho_map.items():
-    parts = url.split('#')
+    parts = url.split('#', 1)
     base_url = parts[0]
     hash_val = parts[1] if len(parts) > 1 else ""
     if base_url not in grouped:

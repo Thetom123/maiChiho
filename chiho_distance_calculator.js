@@ -378,7 +378,7 @@
   // ── 6. 資料來源 ──
 
   const G_CHIHO_MAP = {
-    "#コンパスちほー": "https://gamerch.com/maimai/533869#outline__#コンパスちほー",
+    "#コンパスちほー": "https://gamerch.com/maimai/533869#outline__%23%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%E3%81%A1%E3%81%BB%E3%83%BC",
     "10周年記念ちほー": "https://gamerch.com/maimai/534688#10th_Anniversary",
     "10周年記念ちほー2": "https://gamerch.com/maimai/797298#10th_Anniversary2",
     "7sRefちほー": "https://gamerch.com/maimai/534019#outline__7sRef%E3%81%A1%E3%81%BB%E3%83%BC",
@@ -404,12 +404,14 @@
     "CHUNITHMちほー2": "https://gamerch.com/maimai/714449#Chunithm2",
     "CHUNITHMちほー3": "https://gamerch.com/maimai/839192#Chunithm3",
     "CHUNITHMちほー4": "https://gamerch.com/maimai/941805#CHUNITHM4",
+    "CHUNITHMちほー5": "https://gamerch.com/maimai/533627#outline__CHUNITHM%E3%81%A1%E3%81%BB%E3%83%BC5",
     "D4DJ Groovy Mixちほー": "https://gamerch.com/maimai/534688#D4DJ",
     "DECO*27ちほー": "https://gamerch.com/maimai/714449#DECO27",
     "DECO*27ちほー2": "https://gamerch.com/maimai/941805#DECO27_2",
-    "DEEMOちほー": "https://gamerch.com/maimai/533627#DEEMO",
+    "DEEMOちほー": "https://gamerch.com/maimai/1014763#outline__DEEMO%E3%81%A1%E3%81%BB%E3%83%BC",
     "Diverse Systemちほー": "https://gamerch.com/maimai/534688#Diverse_System",
     "FEAT CONTESTちほー": "https://gamerch.com/maimai/973984#FEAT_CONTEST",
+    "FEAT CONTESTちほー2": "https://gamerch.com/maimai/533627#outline__FEAT%20CONTEST%E3%81%A1%E3%81%BB%E3%83%BC2",
     "GYARIちほー": "https://gamerch.com/maimai/533828#outline__GYARIちほー",
     "GYARIちほー2": "https://gamerch.com/maimai/533913#outline__GYARIちほー2",
     "HARDCORE TANO*Cちほー": "https://gamerch.com/maimai/533946#outline__HARDCORE TANO*Cちほー",
@@ -421,6 +423,7 @@
     "Muse Dashちほー": "https://gamerch.com/maimai/797298#MuseDash",
     "NEEDY GIRL OVERDOSEちほー": "https://gamerch.com/maimai/871568#NEEDY_GIRL_OVERDOSE",
     "NEEDY GIRL OVERDOSEちほー2": "https://gamerch.com/maimai/941805#NEEDY_GIRL_OVERDOSE2",
+    "Paradigm: Rebootちほー": "https://gamerch.com/maimai/973984#outline__Paradigm%3A%20Reboot%E3%81%A1%E3%81%BB%E3%83%BC",
     "Phigrosちほー": "https://gamerch.com/maimai/941805#Phigros",
     "Project DIVAちほー": "https://gamerch.com/maimai/533828#outline__Project DIVAちほー",
     "Project DIVAちほー2": "https://gamerch.com/maimai/533869#outline__Project DIVAちほー2",
@@ -447,6 +450,7 @@
     "かぐや様は告らせたい～天才たちの恋愛頭脳戦～ちほー": "https://gamerch.com/maimai/533869#outline__かぐや様は告らせたい～天才たちの恋愛頭脳戦～ちほー",
     "からめるちほー": "https://gamerch.com/maimai/533828#outline__からめるちほー",
     "からめるちほー2": "https://gamerch.com/maimai/797298#karameru2",
+    "けものフレンズ2ちほー": "https://gamerch.com/maimai/533828#outline__%E3%81%91%E3%82%82%E3%81%AE%E3%83%95%E3%83%AC%E3%83%B3%E3%82%BA2%E3%81%A1%E3%81%BB%E3%83%BC",
     "こっちのけんとちほー": "https://gamerch.com/maimai/973984#kocch_no_kento",
     "ご注文はうさぎですか？？ちほー": "https://gamerch.com/maimai/533913#outline__ご注文はうさぎですか？？ちほー",
     "さなちゃんねるちほー": "https://gamerch.com/maimai/714449#Sana_channel",
@@ -467,16 +471,18 @@
     "はじまりのちほー": "https://gamerch.com/maimai/533997#outline__%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A%E3%81%AE%E3%81%A1%E3%81%BB%E3%83%BC",
     "はじまりのちほー2": "https://gamerch.com/maimai/533997#outline__%E3%81%AF%E3%81%98%E3%81%BE%E3%82%8A%E3%81%AE%E3%81%A1%E3%81%BB%E3%83%BC2",
     "はるまきごはんちほー": "https://gamerch.com/maimai/533946#outline__はるまきごはんちほー",
+    "ぼくわたチャンネルちほー": "https://gamerch.com/maimai/1014763#outline__%E3%81%BC%E3%81%8F%E3%82%8F%E3%81%9F%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%81%A1%E3%81%BB%E3%83%BC",
     "まいまいまいごえんちほー": "https://gamerch.com/maimai/871568#maimaimaigoen",
+    "まじかるちほー": "https://gamerch.com/maimai/533908#outline__%E3%81%BE%E3%81%98%E3%81%8B%E3%82%8B%E3%81%A1%E3%81%BB%E3%83%BC",
     "まちカドまぞくちほー": "https://gamerch.com/maimai/533913#outline__まちカドまぞくちほー",
     "みかんヶ岡ちほー 月夜通り": "https://gamerch.com/maimai/534028#outline__%E3%81%BF%E3%81%8B%E3%82%93%E3%83%B6%E5%B2%A1%E3%81%A1%E3%81%BB%E3%83%BC%20%E6%9C%88%E5%A4%9C%E9%80%9A%E3%82%8A",
-    "みかんヶ岡ちほー 朝焼け通り": "https://gamerch.com/maimai/534028#outline__%E3%81%BF%E3%81%8B%E3%82%93%E3%83%B6%E5%B2%A1%E3%81%A1%E3%81%BB%E3%83%BC%20%E6%9C%88%E5%A4%9C%E9%80%9A%E3%82%8A",
+    "みかんヶ岡ちほー 朝焼け通り": "https://gamerch.com/maimai/534028#outline__%E3%81%BF%E3%81%8B%E3%82%93%E3%83%B6%E5%B2%A1%E3%81%A1%E3%81%BB%E3%83%BC%20%E6%9C%9D%E7%84%BC%E3%81%91%E9%80%9A%E3%82%8A",
     "ゆこぴちほー": "https://gamerch.com/maimai/871568#Yukopi",
     "ゆるキャン△ SEASON2ちほー": "https://gamerch.com/maimai/534104#yurucamp",
     "アイドルマスター SideMちほー": "https://gamerch.com/maimai/534104#idolmaster_SideM",
     "アイドルマスター ミリオンライブ！ちほー": "https://gamerch.com/maimai/534104#idolmaster_millionlive",
     "イロドリミドリちほー": "https://gamerch.com/maimai/533828#outline__イロドリミドリちほー",
-    "イロドリミドリちほー2": "https://gamerch.com/maimai/533627#irodorimidori2",
+    "イロドリミドリちほー2": "https://gamerch.com/maimai/1014763#outline__%E3%82%A4%E3%83%AD%E3%83%89%E3%83%AA%E3%83%9F%E3%83%89%E3%83%AA%E3%81%A1%E3%81%BB%E3%83%BC2",
     "オンゲキちほー": "https://gamerch.com/maimai/533910#ongeki",
     "オンゲキちほー2": "https://gamerch.com/maimai/533910#ongeki2",
     "オンゲキちほー3": "https://gamerch.com/maimai/533910#ongeki3",
@@ -502,6 +508,7 @@
     "スカイストリートちほー7": "https://gamerch.com/maimai/534028#outline__%E3%82%B9%E3%82%AB%E3%82%A4%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88%E3%81%A1%E3%81%BB%E3%83%BC7",
     "ゾンビランドサガちほー": "https://gamerch.com/maimai/533828#outline__ゾンビランドサガちほー",
     "ツユちほー": "https://gamerch.com/maimai/534688#tuyu",
+    "デコミクちほー": "https://gamerch.com/maimai/533627#outline__%E3%83%87%E3%82%B3%E3%83%9F%E3%82%AF%E3%81%A1%E3%81%BB%E3%83%BC",
     "トリコロちほー": "https://gamerch.com/maimai/533997#outline__%E3%83%88%E3%83%AA%E3%82%B3%E3%83%AD%E3%81%A1%E3%81%BB%E3%83%BC",
     "トリコロちほー2": "https://gamerch.com/maimai/533997#outline__%E3%83%88%E3%83%AA%E3%82%B3%E3%83%AD%E3%81%A1%E3%81%BB%E3%83%BC2",
     "ドラゴンちほー": "https://gamerch.com/maimai/534020#outline__%E3%83%89%E3%83%A9%E3%82%B4%E3%83%B3%E3%81%A1%E3%81%BB%E3%83%BC",
@@ -516,14 +523,14 @@
     "パーリィちほー": "https://gamerch.com/maimai/533997#outline__%E3%83%91%E3%83%BC%E3%83%AA%E3%82%A3%E3%81%A1%E3%81%BB%E3%83%BC",
     "パーリィちほー2": "https://gamerch.com/maimai/533997#outline__%E3%83%91%E3%83%BC%E3%83%AA%E3%82%A3%E3%81%A1%E3%81%BB%E3%83%BC2",
     "ヒメヒナちほー": "https://gamerch.com/maimai/797298#HIMEHINA",
-    "ヒメヒナちほー2": "https://gamerch.com/maimai/533627#HIMEHINA2",
+    "ヒメヒナちほー2": "https://gamerch.com/maimai/1014763#outline__%E3%83%92%E3%83%A1%E3%83%92%E3%83%8A%E3%81%A1%E3%81%BB%E3%83%BC2",
     "ビックカメラちほー": "https://gamerch.com/maimai/533946#outline__ビックカメラちほー",
     "ビートまりおちほー": "https://gamerch.com/maimai/941805#beatmario",
     "ピノキオピーちほー": "https://gamerch.com/maimai/797298#pinocchiop",
     "フェスティバルちほー": "https://gamerch.com/maimai/533908#outline__%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB%E3%81%A1%E3%81%BB%E3%83%BC",
     "フェスティバルちほー2": "https://gamerch.com/maimai/533908#outline__%E3%83%95%E3%82%A7%E3%82%B9%E3%83%86%E3%82%A3%E3%83%90%E3%83%AB%E3%81%A1%E3%81%BB%E3%83%BC2",
     "ブルーアーカイブちほー": "https://gamerch.com/maimai/973984#bluearchive",
-    "ブルーアーカイブちほー2": "https://gamerch.com/maimai/533627#bluearchive2",
+    "ブルーアーカイブちほー2": "https://gamerch.com/maimai/1014763#outline__%E3%83%96%E3%83%AB%E3%83%BC%E3%82%A2%E3%83%BC%E3%82%AB%E3%82%A4%E3%83%96%E3%81%A1%E3%81%BB%E3%83%BC2",
     "プリズムちほー": "https://gamerch.com/maimai/533908#outline__%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0%E3%81%A1%E3%81%BB%E3%83%BC",
     "プリズムちほー２": "https://gamerch.com/maimai/533908#outline__%E3%83%97%E3%83%AA%E3%82%BA%E3%83%A0%E3%81%A1%E3%81%BB%E3%83%BC%EF%BC%92",
     "プロジェクトセカイちほー": "https://gamerch.com/maimai/533913#outline__プロジェクトセカイちほー",
@@ -533,9 +540,10 @@
     "ヘブンバーンズレッドちほー": "https://gamerch.com/maimai/839192#heavenburnsred",
     "ポプテピピックちほー": "https://gamerch.com/maimai/533828#outline__ポプテピピックちほー",
     "ポンコツクエストちほー": "https://gamerch.com/maimai/533869#outline__ポンコツクエストちほー",
-    "メダリストちほー": "https://gamerch.com/maimai/533627#medalist",
+    "メダリストちほー": "https://gamerch.com/maimai/1014763#outline__%E3%83%A1%E3%83%80%E3%83%AA%E3%82%B9%E3%83%88%E3%81%A1%E3%81%BB%E3%83%BC",
     "メトロポリスちほー": "https://gamerch.com/maimai/534050#outline__%E3%83%A1%E3%83%88%E3%83%AD%E3%83%9D%E3%83%AA%E3%82%B9%E3%81%A1%E3%81%BB%E3%83%BC",
     "メトロポリスちほー10": "https://gamerch.com/maimai/534050#outline__%E3%83%A1%E3%83%88%E3%83%AD%E3%83%9D%E3%83%AA%E3%82%B9%E3%81%A1%E3%81%BB%E3%83%BC10",
+    "メトロポリスちほー11": "https://gamerch.com/maimai/534050#outline__%E3%83%A1%E3%83%88%E3%83%AD%E3%83%9D%E3%83%AA%E3%82%B9%E3%81%A1%E3%81%BB%E3%83%BC11",
     "メトロポリスちほー2 イーシュ襲来": "https://gamerch.com/maimai/534050#outline__%E3%83%A1%E3%83%88%E3%83%AD%E3%83%9D%E3%83%AA%E3%82%B9%E3%81%A1%E3%81%BB%E3%83%BC2%20%E3%82%A4%E3%83%BC%E3%82%B7%E3%83%A5%E8%A5%B2%E6%9D%A5",
     "メトロポリスちほー2 黒姫の逆襲": "https://gamerch.com/maimai/534050#outline__%E3%83%A1%E3%83%88%E3%83%AD%E3%83%9D%E3%83%AA%E3%82%B9%E3%81%A1%E3%81%BB%E3%83%BC2%20%E9%BB%92%E5%A7%AB%E3%81%AE%E9%80%86%E8%A5%B2",
     "メトロポリスちほー3": "https://gamerch.com/maimai/534050#outline__%E3%83%A1%E3%83%88%E3%83%AD%E3%83%9D%E3%83%AA%E3%82%B9%E3%81%A1%E3%81%BB%E3%83%BC3",
@@ -570,7 +578,8 @@
     "小春六花・夏色花梨・花隈千冬ちほー": "https://gamerch.com/maimai/941805#rikka_karin_chifuyu",
     "小林さんちのメイドラゴンSちほー": "https://gamerch.com/maimai/534688#maidragonS",
     "怪獣娘ちほー": "https://gamerch.com/maimai/533828#outline__怪獣娘ちほー",
-    "月面ちほー・裏月面ちほー": "https://gamerch.com/maimai/813771",
+    "裏 月面ちほー": "https://gamerch.com/maimai/813771#outline__%E8%A3%8F%20%E6%9C%88%E9%9D%A2%E3%81%A1%E3%81%BB%E3%83%BC",
+    "月面ちほー": "https://gamerch.com/maimai/813771#outline__%E6%9C%88%E9%9D%A2%E3%81%A1%E3%81%BB%E3%83%BC",
     "東北ずん子ちほー": "https://gamerch.com/maimai/839192#TohokuZunko",
     "東方Project 博麗神社～春祭りちほー": "https://gamerch.com/maimai/534688#Toho_springfestival",
     "東方Project×アトレ秋葉原ちほー": "https://gamerch.com/maimai/533869#outline__東方Project×アトレ秋葉原ちほー",
@@ -579,35 +588,36 @@
     "東方Projectちほー": "https://gamerch.com/maimai/533828#outline__東方Projectちほー",
     "東方Projectリバイバルちほー": "https://gamerch.com/maimai/533913#outline__東方Projectリバイバルちほー",
     "東方Projectリバイバルちほー2": "https://gamerch.com/maimai/533946#outline__東方Projectリバイバルちほー2",
-    "東方ダンマクカグラ ファンタジア・ロストちほーちほー": "https://gamerch.com/maimai/871568#Toho_Danmaku2",
+    "東方ダンマクカグラ ファンタジア・ロストちほー": "https://gamerch.com/maimai/871568#Toho_Danmaku2",
     "東方ダンマクカグラちほー": "https://gamerch.com/maimai/534104#Toho_Danmaku",
-    "森羅万象ちほー": "https://gamerch.com/maimai/533627#shinrabansho",
+    "森羅万象ちほー": "https://gamerch.com/maimai/1014763#outline__%E6%A3%AE%E7%BE%85%E4%B8%87%E8%B1%A1%E3%81%A1%E3%81%BB%E3%83%BC",
     "樋口楓ちほー": "https://gamerch.com/maimai/714449#HiguchiKaede",
-    "涼宮ハルヒちほー": "https://gamerch.com/maimai/533627#haruhi",
+    "涼宮ハルヒちほー": "https://gamerch.com/maimai/1014763#outline__%E6%B6%BC%E5%AE%AE%E3%83%8F%E3%83%AB%E3%83%92%E3%81%A1%E3%81%BB%E3%83%BC",
     "炎炎ノ消防隊ちほー": "https://gamerch.com/maimai/533946#outline__炎炎ノ消防隊ちほー",
     "異世界おじさんちほー": "https://gamerch.com/maimai/839192#isekaiojisan",
     "異世界かるてっとちほー": "https://gamerch.com/maimai/533869#outline__異世界かるてっとちほー",
-    "神椿市協奏中。ちほー": "https://gamerch.com/maimai/533627#kamitsubaki",
+    "神椿市協奏中。ちほー": "https://gamerch.com/maimai/941805#outline__%E7%A5%9E%E6%A4%BF%E5%B8%82%E5%8D%94%E5%A5%8F%E4%B8%AD%E3%80%82%E3%81%A1%E3%81%BB%E3%83%BC",
     "結月ゆかりちほー": "https://gamerch.com/maimai/533828#outline__結月ゆかりちほー",
     "舞ヶ原シンセ研究会ちほー": "https://gamerch.com/maimai/534104#maigahara",
     "花譜ちほー": "https://gamerch.com/maimai/871568#kaf",
     "葬送のフリーレンちほー": "https://gamerch.com/maimai/910515#frieren",
-    "那須どうぶつ王国ちほー": "https://gamerch.com/maimai/533627#nasu_oukoku",
-    "都市伝説解体センターちほー": "https://gamerch.com/maimai/533627#shueisha",
+    "那須どうぶつ王国ちほー": "https://gamerch.com/maimai/941805#outline__%E9%82%A3%E9%A0%88%E3%81%A9%E3%81%86%E3%81%B6%E3%81%A4%E7%8E%8B%E5%9B%BD%E3%81%A1%E3%81%BB%E3%83%BC",
+    "都市伝説解体センターちほー": "https://gamerch.com/maimai/1014763#outline__%E9%83%BD%E5%B8%82%E4%BC%9D%E8%AA%AC%E8%A7%A3%E4%BD%93%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC%E3%81%A1%E3%81%BB%E3%83%BC",
     "重音テトちほー": "https://gamerch.com/maimai/910515#teto",
     "電音部ちほー": "https://gamerch.com/maimai/714449#Denonbu",
     "青春ちほー": "https://gamerch.com/maimai/534028#outline__%E9%9D%92%E6%98%A5%E3%81%A1%E3%81%BB%E3%83%BC",
     "音楽的同位体　可不ちほー": "https://gamerch.com/maimai/797298#KAFU",
     "高天原ちほー": "https://gamerch.com/maimai/533907#outline__%E9%AB%98%E5%A4%A9%E5%8E%9F%E3%81%A1%E3%81%BB%E3%83%BC",
     "高天原ちほー2": "https://gamerch.com/maimai/533907#outline__%E9%AB%98%E5%A4%A9%E5%8E%9F%E3%81%A1%E3%81%BB%E3%83%BC2",
+    "魔法おうこくちほー": "https://gamerch.com/maimai/533997#outline__%E9%AD%94%E6%B3%95%E3%81%8A%E3%81%86%E3%81%93%E3%81%8F%E3%81%A1%E3%81%BB%E3%83%BC",
     "＃コンパスちほー2": "https://gamerch.com/maimai/871568#compass2",
-    "マサラダちほー": "https://gamerch.com/maimai/533627#masarada",
-    "Rotaenoちほー": "https://gamerch.com/maimai/533627#Rotaeno",
-    "野原ひろし 昼メシの流儀 ちほー": "https://gamerch.com/maimai/533627#noharahiroshi",
-    "超かぐや姫！ちほー": "https://gamerch.com/maimai/533627#cho-kaguya",
-    "Muse Dashちほー2": "https://gamerch.com/maimai/533627#musedash2",
-    "k4sen ＆ Diverse Systemちほー2": "https://gamerch.com/maimai/533627#Diverse_System2",
-    "GRANRODEOちほー": "https://gamerch.com/maimai/533627#GRANRODEO"
+    "マサラダちほー": "https://gamerch.com/maimai/1014763#outline__%E3%83%9E%E3%82%B5%E3%83%A9%E3%83%80%E3%81%A1%E3%81%BB%E3%83%BC",
+    "Rotaenoちほー": "https://gamerch.com/maimai/1014763#outline__Rotaeno%E3%81%A1%E3%81%BB%E3%83%BC",
+    "野原ひろし 昼メシの流儀 ちほー": "https://gamerch.com/maimai/1039451#outline__%E9%87%8E%E5%8E%9F%E3%81%B2%E3%82%8D%E3%81%97%20%E6%98%BC%E3%83%A1%E3%82%B7%E3%81%AE%E6%B5%81%E5%84%80%20%E3%81%A1%E3%81%BB%E3%83%BC",
+    "超かぐや姫！ちほー": "https://gamerch.com/maimai/1039451#outline__%E8%B6%85%E3%81%8B%E3%81%90%E3%82%84%E5%A7%AB%EF%BC%81%E3%81%A1%E3%81%BB%E3%83%BC",
+    "Muse Dashちほー2": "https://gamerch.com/maimai/1039451#outline__Muse%20Dash%E3%81%A1%E3%81%BB%E3%83%BC2",
+    "k4sen ＆ Diverse Systemちほー2": "https://gamerch.com/maimai/533627#outline__k4sen%20%EF%BC%86%20Diverse%20System%E3%81%A1%E3%81%BB%E3%83%BC2",
+    "GRANRODEOちほー": "https://gamerch.com/maimai/533627#outline__GRANRODEO%E3%81%A1%E3%81%BB%E3%83%BC"
   };
 
   // ── 6.5 跨網域請求 (CORS Proxy) ──
@@ -712,8 +722,9 @@
       return null;
     }
 
-    const basePageUrl = targetUrl.split('#')[0];
-    const hash = targetUrl.includes('#') ? targetUrl.split('#')[1] : '';
+    const hashIdx = targetUrl.indexOf('#');
+    const basePageUrl = hashIdx !== -1 ? targetUrl.slice(0, hashIdx) : targetUrl;
+    const hash = hashIdx !== -1 ? targetUrl.slice(hashIdx + 1) : '';
 
     console.log(`[Chiho] 正在抓取 Gamerch 頁面: ${basePageUrl} (Hash: ${hash})`);
     try {
@@ -740,7 +751,7 @@
     if (hash) {
       try {
         const decodedHash = decodeURIComponent(hash);
-        let el = doc.getElementById(decodedHash) || doc.querySelector(`[id*="${decodedHash}"]`);
+        let el = doc.getElementById(hash) || doc.getElementById(decodedHash) || doc.querySelector(`[id*="${decodedHash}"]`);
         if (el) {
           if (['H2', 'H3', 'H4'].includes(el.tagName)) {
             found = el;

@@ -6,43 +6,67 @@
         "no": 1,
         "cumulative": 0,
         "type": "つあーメンバー",
-        "name": "霧雨魔理沙"
+        "name": "グスタフ ハイドリヒ"
       },
       {
         "no": 2,
         "cumulative": 10,
-        "type": "楽曲",
-        "name": "全力ハッピーライフ"
+        "type": "つあーメンバー",
+        "name": "マリア=S=レオンブルク"
       },
       {
         "no": 3,
-        "cumulative": 25,
-        "type": "つあーメンバー",
-        "name": "鈴仙優曇華院イナバ"
+        "cumulative": 20,
+        "type": "楽曲",
+        "name": "クレイジー・ビート"
       },
       {
         "no": 4,
-        "cumulative": 140,
+        "cumulative": 40,
         "type": "つあーメンバー",
-        "name": "洩矢諏訪子"
+        "name": "ヴィーナス ポロロッチョ"
       },
       {
         "no": 5,
-        "cumulative": 650,
-        "type": "つあーメンバー",
-        "name": "藤原妹紅"
+        "cumulative": 100,
+        "type": "楽曲",
+        "name": "バイオレンストリガー"
       },
       {
         "no": 6,
-        "cumulative": 3000,
+        "cumulative": 220,
         "type": "つあーメンバー",
-        "name": "火焔猫燐"
+        "name": "メグメグ"
       },
       {
         "no": 7,
-        "cumulative": 16500,
+        "cumulative": 500,
+        "type": "つあーメンバー",
+        "name": "Voidoll"
+      },
+      {
+        "no": 8,
+        "cumulative": 1200,
+        "type": "つあーメンバー",
+        "name": "リリカ"
+      },
+      {
+        "no": 9,
+        "cumulative": 2600,
+        "type": "つあーメンバー",
+        "name": "ルチアーノ"
+      },
+      {
+        "no": 10,
+        "cumulative": 8500,
+        "type": "つあーメンバー",
+        "name": "桜華 忠臣"
+      },
+      {
+        "no": 11,
+        "cumulative": 16000,
         "type": "ネームプレート",
-        "name": "東方Project×アトレ秋葉原ちほー"
+        "name": "#コンパスちほー"
       }
     ]
   },
@@ -7434,6 +7458,653 @@
       }
     ]
   },
+  "神椿市協奏中。ちほー": {
+    "mapName": "神椿市協奏中。ちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "可不"
+      },
+      {
+        "no": 2,
+        "cumulative": 10,
+        "type": "つあーメンバー",
+        "name": "星界"
+      },
+      {
+        "no": 3,
+        "cumulative": 25,
+        "type": "課題曲",
+        "name": "ゆりかご"
+      },
+      {
+        "no": 4,
+        "cumulative": 50,
+        "type": "ネームプレート",
+        "name": "神椿市協奏中。ちほー その1"
+      },
+      {
+        "no": 5,
+        "cumulative": 70,
+        "type": "つあーメンバー",
+        "name": "裏命"
+      },
+      {
+        "no": 6,
+        "cumulative": 90,
+        "type": "つあーメンバー",
+        "name": "狐子"
+      },
+      {
+        "no": 7,
+        "cumulative": 100,
+        "type": "フレーム",
+        "name": "神椿市協奏中。ちほー その1"
+      },
+      {
+        "no": 8,
+        "cumulative": 130,
+        "type": "つあーメンバー",
+        "name": "羽累"
+      },
+      {
+        "no": 9,
+        "cumulative": 180,
+        "type": "ネームプレート",
+        "name": "神椿市協奏中。ちほー その2"
+      },
+      {
+        "no": 10,
+        "cumulative": 230,
+        "type": "フレーム",
+        "name": "神椿市協奏中。ちほー その2"
+      },
+      {
+        "no": 11,
+        "cumulative": 280,
+        "type": "課題曲",
+        "name": "月光"
+      },
+      {
+        "no": 12,
+        "cumulative": 300,
+        "type": "フレーム",
+        "name": "神椿市協奏中。ちほー その3"
+      }
+    ]
+  },
+  "那須どうぶつ王国ちほー": {
+    "mapName": "那須どうぶつ王国ちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "ポリー"
+      },
+      {
+        "no": 2,
+        "cumulative": 12,
+        "type": "つあーメンバー",
+        "name": "ボル"
+      },
+      {
+        "no": 3,
+        "cumulative": 23,
+        "type": "課題曲",
+        "name": "マヌルネコのうた"
+      },
+      {
+        "no": 4,
+        "cumulative": 48,
+        "type": "ネームプレート",
+        "name": "那須どうぶつ王国ちほー"
+      },
+      {
+        "no": 5,
+        "cumulative": 72,
+        "type": "つあーメンバー",
+        "name": "ポリー（あくび）"
+      },
+      {
+        "no": 6,
+        "cumulative": 108,
+        "type": "つあーメンバー",
+        "name": "顔のパーツが中心に寄っているポリー*2"
+      },
+      {
+        "no": 7,
+        "cumulative": 140,
+        "type": "つあーメンバー",
+        "name": "スナネコ"
+      },
+      {
+        "no": 8,
+        "cumulative": 180,
+        "type": "課題曲",
+        "name": "スナネコのうた"
+      },
+      {
+        "no": 9,
+        "cumulative": 200,
+        "type": "フレーム",
+        "name": "那須どうぶつ王国ちほー"
+      }
+    ]
+  },
+  "CHUNITHMちほー5": {
+    "mapName": "CHUNITHMちほー5",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "蛇狩 あこ"
+      },
+      {
+        "no": 2,
+        "cumulative": 50,
+        "type": "課題曲",
+        "name": "メッちゅう殴打"
+      },
+      {
+        "no": 3,
+        "cumulative": 75,
+        "type": "つあーメンバー",
+        "name": "ムッシュ・シャポー"
+      },
+      {
+        "no": 4,
+        "cumulative": 100,
+        "type": "つあーメンバー",
+        "name": "ソロ・モーニア"
+      },
+      {
+        "no": 5,
+        "cumulative": 150,
+        "type": "課題曲",
+        "name": "SQUAD-Phvntom-"
+      },
+      {
+        "no": 6,
+        "cumulative": 175,
+        "type": "ネームプレート",
+        "name": "CHUNITHMちほー5 その1"
+      },
+      {
+        "no": 7,
+        "cumulative": 225,
+        "type": "フレーム",
+        "name": "CHUNITHMちほー5 その1"
+      },
+      {
+        "no": 8,
+        "cumulative": 275,
+        "type": "つあーメンバー",
+        "name": "黄泉の盟主 ネルガル"
+      },
+      {
+        "no": 9,
+        "cumulative": 325,
+        "type": "つあーメンバー",
+        "name": "サウル・カイム"
+      },
+      {
+        "no": 10,
+        "cumulative": 375,
+        "type": "つあーメンバー",
+        "name": "ロト・トゥエルヴ／赤き死神"
+      },
+      {
+        "no": 11,
+        "cumulative": 450,
+        "type": "解禁楽曲",
+        "name": "Elusive Enforcer"
+      },
+      {
+        "no": 12,
+        "cumulative": 475,
+        "type": "ネームプレート",
+        "name": "CHUNITHMちほー5 その2"
+      },
+      {
+        "no": 13,
+        "cumulative": 500,
+        "type": "つあーメンバー",
+        "name": "ペンデュラム・オルタ"
+      },
+      {
+        "no": 14,
+        "cumulative": 525,
+        "type": "つあーメンバー",
+        "name": "カイナン・メルヴィアス"
+      },
+      {
+        "no": 15,
+        "cumulative": 550,
+        "type": "課題曲",
+        "name": "Λzure Vixen"
+      },
+      {
+        "no": 16,
+        "cumulative": 575,
+        "type": "ネームプレート",
+        "name": "CHUNITHMちほー5 その3"
+      },
+      {
+        "no": 17,
+        "cumulative": 600,
+        "type": "つあーメンバー",
+        "name": "MDA-21【レグルス】"
+      },
+      {
+        "no": 18,
+        "cumulative": 625,
+        "type": "つあーメンバー",
+        "name": "導師 ミィム・ミクラー／真なる世界への祈り"
+      },
+      {
+        "no": 19,
+        "cumulative": 650,
+        "type": "解禁楽曲",
+        "name": "うたかたのせかいで"
+      },
+      {
+        "no": 20,
+        "cumulative": 700,
+        "type": "フレーム",
+        "name": "CHUNITHMちほー5 その2"
+      }
+    ]
+  },
+  "FEAT CONTESTちほー2": {
+    "mapName": "FEAT CONTESTちほー2",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "FEATちゃん"
+      },
+      {
+        "no": 2,
+        "cumulative": 25,
+        "type": "つあーメンバー",
+        "name": "Mono."
+      },
+      {
+        "no": 3,
+        "cumulative": 50,
+        "type": "課題曲",
+        "name": "物語たる迄"
+      },
+      {
+        "no": 4,
+        "cumulative": 75,
+        "type": "フレーム",
+        "name": "FEAT CONTESTちほー2 その1"
+      },
+      {
+        "no": 5,
+        "cumulative": 125,
+        "type": "つあーメンバー",
+        "name": "重音テト（Nefilim）"
+      },
+      {
+        "no": 6,
+        "cumulative": 150,
+        "type": "課題曲",
+        "name": "Nefilim"
+      },
+      {
+        "no": 7,
+        "cumulative": 175,
+        "type": "フレーム",
+        "name": "FEAT CONTESTちほー2 その2"
+      },
+      {
+        "no": 8,
+        "cumulative": 200,
+        "type": "ネームプレート",
+        "name": "FEAT CONTESTちほー2"
+      },
+      {
+        "no": 9,
+        "cumulative": 250,
+        "type": "つあーメンバー",
+        "name": "N"
+      },
+      {
+        "no": 10,
+        "cumulative": 300,
+        "type": "解禁楽曲",
+        "name": "Light year (feat.Sea otter club)"
+      },
+      {
+        "no": 11,
+        "cumulative": 325,
+        "type": "フレーム",
+        "name": "FEAT CONTESTちほー2 その3"
+      },
+      {
+        "no": 12,
+        "cumulative": 350,
+        "type": "つあーメンバー",
+        "name": "背面８回宙返り"
+      },
+      {
+        "no": 13,
+        "cumulative": 550,
+        "type": "パーフェクトチャレンジ楽曲",
+        "name": "＼ﾕｰﾓｱ／ feat. 結月ゆかり"
+      },
+      {
+        "no": 14,
+        "cumulative": 600,
+        "type": "フレーム",
+        "name": "FEAT CONTESTちほー2 その4"
+      }
+    ]
+  },
+  "デコミクちほー": {
+    "mapName": "デコミクちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "デコミク（ライトネス）"
+      },
+      {
+        "no": 2,
+        "cumulative": 10,
+        "type": "つあーメンバー",
+        "name": "デコミク（ダークネス）"
+      },
+      {
+        "no": 3,
+        "cumulative": 25,
+        "type": "課題曲",
+        "name": "チェリーポップ"
+      },
+      {
+        "no": 4,
+        "cumulative": 40,
+        "type": "ネームプレート",
+        "name": "デコミクちほー その1"
+      },
+      {
+        "no": 5,
+        "cumulative": 50,
+        "type": "つあーメンバー",
+        "name": "にーにゃ"
+      },
+      {
+        "no": 6,
+        "cumulative": 60,
+        "type": "課題曲",
+        "name": "愛言葉V"
+      },
+      {
+        "no": 7,
+        "cumulative": 70,
+        "type": "フレーム",
+        "name": "デコミクちほー その1"
+      },
+      {
+        "no": 8,
+        "cumulative": 90,
+        "type": "つあーメンバー",
+        "name": "デコミク（ライトネス / ライトで可愛い）"
+      },
+      {
+        "no": 9,
+        "cumulative": 100,
+        "type": "つあーメンバー",
+        "name": "デコミク（ダークネス / ダークで病み）"
+      },
+      {
+        "no": 10,
+        "cumulative": 120,
+        "type": "課題曲",
+        "name": "モニタリング (Best Friend Remix)"
+      },
+      {
+        "no": 11,
+        "cumulative": 130,
+        "type": "フレーム",
+        "name": "デコミクちほー その2"
+      },
+      {
+        "no": 12,
+        "cumulative": 150,
+        "type": "ネームプレート",
+        "name": "デコミクちほー その2"
+      },
+      {
+        "no": 13,
+        "cumulative": 170,
+        "type": "フレーム",
+        "name": "デコミクちほー その3"
+      },
+      {
+        "no": 14,
+        "cumulative": 190,
+        "type": "つあーメンバー",
+        "name": "初音ミク（モニタリング）"
+      },
+      {
+        "no": 15,
+        "cumulative": 200,
+        "type": "つあーメンバー",
+        "name": "初音ミク（テレパシ）"
+      },
+      {
+        "no": 16,
+        "cumulative": 225,
+        "type": "ネームプレート",
+        "name": "デコミクちほー その3"
+      },
+      {
+        "no": 17,
+        "cumulative": 250,
+        "type": "ネームプレート",
+        "name": "デコミクちほー その4"
+      },
+      {
+        "no": 18,
+        "cumulative": 275,
+        "type": "ネームプレート",
+        "name": "デコミクちほー その5"
+      },
+      {
+        "no": 19,
+        "cumulative": 300,
+        "type": "ネームプレート",
+        "name": "デコミクちほー その6"
+      },
+      {
+        "no": 20,
+        "cumulative": 325,
+        "type": "フレーム",
+        "name": "デコミクちほー その4"
+      },
+      {
+        "no": 21,
+        "cumulative": 350,
+        "type": "課題曲",
+        "name": "テレパシ"
+      },
+      {
+        "no": 22,
+        "cumulative": 375,
+        "type": "フレーム",
+        "name": "デコミクちほー その5"
+      },
+      {
+        "no": 23,
+        "cumulative": 400,
+        "type": "フレーム",
+        "name": "デコミクちほー その6"
+      }
+    ]
+  },
+  "k4sen ＆ Diverse Systemちほー2": {
+    "mapName": "k4sen ＆ Diverse Systemちほー2",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "k4sen"
+      },
+      {
+        "no": 2,
+        "cumulative": 50,
+        "type": "課題曲",
+        "name": "All Over Again"
+      },
+      {
+        "no": 3,
+        "cumulative": 75,
+        "type": "ネームプレート",
+        "name": "k4sen ＆ Diverse Systemちほー2 その1"
+      },
+      {
+        "no": 4,
+        "cumulative": 125,
+        "type": "つあーメンバー",
+        "name": "silky6（Stream Palette 5）"
+      },
+      {
+        "no": 5,
+        "cumulative": 150,
+        "type": "つあーメンバー",
+        "name": "NENE（Stream Palette 5）"
+      },
+      {
+        "no": 6,
+        "cumulative": 200,
+        "type": "課題曲",
+        "name": "Energy"
+      },
+      {
+        "no": 7,
+        "cumulative": 225,
+        "type": "ネームプレート",
+        "name": "k4sen ＆ Diverse Systemちほー2 その2"
+      },
+      {
+        "no": 8,
+        "cumulative": 250,
+        "type": "フレーム",
+        "name": "k4sen ＆ Diverse Systemちほー2 その1"
+      },
+      {
+        "no": 9,
+        "cumulative": 275,
+        "type": "つあーメンバー",
+        "name": "silky6（Stream Palette 6）"
+      },
+      {
+        "no": 10,
+        "cumulative": 300,
+        "type": "つあーメンバー",
+        "name": "NENE（Stream Palette 6）"
+      },
+      {
+        "no": 11,
+        "cumulative": 400,
+        "type": "解禁楽曲",
+        "name": "Crossfire"
+      },
+      {
+        "no": 12,
+        "cumulative": 425,
+        "type": "ネームプレート",
+        "name": "k4sen ＆ Diverse Systemちほー2 その3"
+      },
+      {
+        "no": 13,
+        "cumulative": 550,
+        "type": "解禁楽曲",
+        "name": "RE!NCARN4T10N"
+      },
+      {
+        "no": 14,
+        "cumulative": 600,
+        "type": "フレーム",
+        "name": "k4sen ＆ Diverse Systemちほー2 その2"
+      }
+    ]
+  },
+  "GRANRODEOちほー": {
+    "mapName": "GRANRODEOちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "KISHOW (谷山紀章)"
+      },
+      {
+        "no": 2,
+        "cumulative": 20,
+        "type": "課題曲",
+        "name": "ChaosBlue"
+      },
+      {
+        "no": 3,
+        "cumulative": 50,
+        "type": "ネームプレート",
+        "name": "GRANRODEOちほー"
+      },
+      {
+        "no": 4,
+        "cumulative": 75,
+        "type": "つあーメンバー",
+        "name": "e-ZUKA (飯塚昌明)"
+      },
+      {
+        "no": 5,
+        "cumulative": 100,
+        "type": "つあーメンバー",
+        "name": "ロジャー"
+      },
+      {
+        "no": 6,
+        "cumulative": 125,
+        "type": "つあーメンバー",
+        "name": "ジーナ"
+      },
+      {
+        "no": 7,
+        "cumulative": 150,
+        "type": "課題曲",
+        "name": "GO GO PARADISE!!"
+      },
+      {
+        "no": 8,
+        "cumulative": 175,
+        "type": "つあーメンバー",
+        "name": "カオトン"
+      },
+      {
+        "no": 9,
+        "cumulative": 225,
+        "type": "課題曲",
+        "name": "Can Do"
+      },
+      {
+        "no": 10,
+        "cumulative": 250,
+        "type": "フレーム",
+        "name": "GRANRODEOちほー"
+      }
+    ]
+  },
   "DEEMOちほー": {
     "mapName": "DEEMOちほー",
     "rewards": [
@@ -7520,6 +8191,89 @@
         "cumulative": 700,
         "type": "フレーム",
         "name": "DEEMOちほー その2"
+      }
+    ]
+  },
+  "ぼくわたチャンネルちほー": {
+    "mapName": "ぼくわたチャンネルちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "ぼくくん"
+      },
+      {
+        "no": 2,
+        "cumulative": 10,
+        "type": "つあーメンバー",
+        "name": "わたしちゃん"
+      },
+      {
+        "no": 3,
+        "cumulative": 25,
+        "type": "課題曲",
+        "name": "ボックスワンターバ〜ン"
+      },
+      {
+        "no": 4,
+        "cumulative": 50,
+        "type": "ネームプレート",
+        "name": "ぼくわたチャンネルちほー"
+      },
+      {
+        "no": 5,
+        "cumulative": 75,
+        "type": "称号",
+        "name": "maimaiにバランボンが来るわよ！"
+      },
+      {
+        "no": 6,
+        "cumulative": 100,
+        "type": "つあーメンバー",
+        "name": "バランボン紫"
+      },
+      {
+        "no": 7,
+        "cumulative": 120,
+        "type": "つあーメンバー",
+        "name": "バランボン青"
+      },
+      {
+        "no": 8,
+        "cumulative": 140,
+        "type": "つあーメンバー",
+        "name": "バランボン緑"
+      },
+      {
+        "no": 9,
+        "cumulative": 160,
+        "type": "つあーメンバー",
+        "name": "バランボン黄"
+      },
+      {
+        "no": 10,
+        "cumulative": 180,
+        "type": "つあーメンバー",
+        "name": "バランボン橙"
+      },
+      {
+        "no": 11,
+        "cumulative": 200,
+        "type": "つあーメンバー",
+        "name": "バランボン赤"
+      },
+      {
+        "no": 12,
+        "cumulative": 225,
+        "type": "つあーメンバー",
+        "name": "バランボン桃"
+      },
+      {
+        "no": 13,
+        "cumulative": 250,
+        "type": "フレーム",
+        "name": "ぼくわたチャンネルちほー"
       }
     ]
   },
@@ -8653,6 +9407,71 @@
       }
     ]
   },
+  "Paradigm: Rebootちほー": {
+    "mapName": "Paradigm: Rebootちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "アルカイド"
+      },
+      {
+        "no": 2,
+        "cumulative": 50,
+        "type": "課題曲",
+        "name": "Restricted Access"
+      },
+      {
+        "no": 3,
+        "cumulative": 100,
+        "type": "つあーメンバー",
+        "name": "パラ"
+      },
+      {
+        "no": 4,
+        "cumulative": 150,
+        "type": "つあーメンバー",
+        "name": "ユン"
+      },
+      {
+        "no": 5,
+        "cumulative": 200,
+        "type": "つあーメンバー",
+        "name": "リン"
+      },
+      {
+        "no": 6,
+        "cumulative": 300,
+        "type": "課題曲",
+        "name": "胡蝶乃舞"
+      },
+      {
+        "no": 7,
+        "cumulative": 350,
+        "type": "ネームプレート",
+        "name": "Paradigm: Rebootちほー"
+      },
+      {
+        "no": 8,
+        "cumulative": 450,
+        "type": "つあーメンバー",
+        "name": "ログ"
+      },
+      {
+        "no": 9,
+        "cumulative": 600,
+        "type": "解禁楽曲",
+        "name": "零號車輛"
+      },
+      {
+        "no": 10,
+        "cumulative": 700,
+        "type": "フレーム",
+        "name": "Paradigm: Rebootちほー"
+      }
+    ]
+  },
   "Project ONSOKUちほー": {
     "mapName": "Project ONSOKUちほー",
     "rewards": [
@@ -9722,39 +10541,104 @@
       },
       {
         "no": 2,
-        "cumulative": 25,
-        "type": "楽曲",
+        "cumulative": 10,
+        "type": "解禁楽曲",
         "name": "♡マイマイマイラブ♡"
       },
       {
         "no": 3,
-        "cumulative": 50,
+        "cumulative": 20,
         "type": "つあーメンバー",
         "name": "からめる/ねこ/DJ"
       },
       {
         "no": 4,
-        "cumulative": 80,
+        "cumulative": 100,
         "type": "つあーメンバー",
         "name": "からめる/人/まいった"
       },
       {
         "no": 5,
-        "cumulative": 120,
-        "type": "譜面",
-        "name": "ENERGY SYNERGY MATRIX(でらっくす譜面)"
+        "cumulative": 210,
+        "type": "解禁楽曲",
+        "name": "ENERGY SYNERGY MATRIX(DX譜面)"
       },
       {
         "no": 6,
-        "cumulative": 160,
+        "cumulative": 800,
         "type": "つあーメンバー",
         "name": "からめる/人/刺身"
       },
       {
         "no": 7,
-        "cumulative": 200,
+        "cumulative": 7000,
         "type": "つあーメンバー",
         "name": "からめる/レース"
+      }
+    ]
+  },
+  "けものフレンズ2ちほー": {
+    "mapName": "けものフレンズ2ちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "サーバル"
+      },
+      {
+        "no": 2,
+        "cumulative": 10,
+        "type": "解禁楽曲",
+        "name": "乗ってけ！ジャパリビート"
+      },
+      {
+        "no": 3,
+        "cumulative": 25,
+        "type": "つあーメンバー",
+        "name": "ロイヤルペンギン"
+      },
+      {
+        "no": 4,
+        "cumulative": 60,
+        "type": "解禁楽曲",
+        "name": "フレ！フレ！ベストフレンズ"
+      },
+      {
+        "no": 5,
+        "cumulative": 180,
+        "type": "つあーメンバー",
+        "name": "コウテイペンギン"
+      },
+      {
+        "no": 6,
+        "cumulative": 500,
+        "type": "つあーメンバー",
+        "name": "ジェンツーペンギン"
+      },
+      {
+        "no": 7,
+        "cumulative": 1250,
+        "type": "つあーメンバー",
+        "name": "イワトビペンギン"
+      },
+      {
+        "no": 8,
+        "cumulative": 2500,
+        "type": "つあーメンバー",
+        "name": "フンボルトペンギン"
+      },
+      {
+        "no": 9,
+        "cumulative": 7500,
+        "type": "つあーメンバー",
+        "name": "フェネック"
+      },
+      {
+        "no": 10,
+        "cumulative": 14000,
+        "type": "つあーメンバー",
+        "name": "アライグマ"
       }
     ]
   },
@@ -9770,7 +10654,7 @@
       {
         "no": 2,
         "cumulative": 10,
-        "type": "楽曲",
+        "type": "解禁楽曲",
         "name": "Agitation！"
       },
       {
@@ -9788,7 +10672,7 @@
       {
         "no": 5,
         "cumulative": 150,
-        "type": "楽曲",
+        "type": "解禁楽曲",
         "name": "管弦楽組曲 第3番 ニ長調「第2曲（G線上のアリア）」BWV.1068-2"
       },
       {
@@ -9806,8 +10690,8 @@
       {
         "no": 8,
         "cumulative": 900,
-        "type": "楽曲",
-        "name": "Change Our MIRAI！(でらっくす譜面)"
+        "type": "解禁楽曲",
+        "name": "Change Our MIRAI！(DX譜面)"
       },
       {
         "no": 9,
@@ -9847,7 +10731,7 @@
       {
         "no": 2,
         "cumulative": 10,
-        "type": "楽曲",
+        "type": "解禁楽曲",
         "name": "徒花ネクロマンシー"
       },
       {
@@ -9889,7 +10773,7 @@
       {
         "no": 9,
         "cumulative": 750,
-        "type": "楽曲",
+        "type": "解禁楽曲",
         "name": "目覚めRETURNER"
       },
       {
@@ -9937,7 +10821,7 @@
         "no": 4,
         "cumulative": 140,
         "type": "解禁楽曲",
-        "name": "POP TEAM EPIC(DX)"
+        "name": "POP TEAM EPIC(DX譜面)"
       },
       {
         "no": 5,
@@ -10048,7 +10932,7 @@
       {
         "no": 2,
         "cumulative": 10,
-        "type": "楽曲",
+        "type": "解禁楽曲",
         "name": "げきオコスティックファイナリアリティぷんぷんマスタースパーク"
       },
       {
@@ -10060,8 +10944,8 @@
       {
         "no": 4,
         "cumulative": 40,
-        "type": "楽曲",
-        "name": "Calamity Fortune(でらっくす譜面)"
+        "type": "解禁楽曲",
+        "name": "Calamity Fortune(DX譜面)"
       },
       {
         "no": 5,
@@ -10078,7 +10962,7 @@
       {
         "no": 7,
         "cumulative": 320,
-        "type": "楽曲",
+        "type": "解禁楽曲",
         "name": "Little \"Sister\" Bitch"
       },
       {
@@ -10096,7 +10980,7 @@
       {
         "no": 10,
         "cumulative": 900,
-        "type": "楽曲",
+        "type": "解禁楽曲",
         "name": "Yakumo >>JOINT STRUGGLE (2019 Update)"
       },
       {
@@ -10937,8 +11821,8 @@
       }
     ]
   },
-  "東方ダンマクカグラ ファンタジア・ロストちほーちほー": {
-    "mapName": "東方ダンマクカグラ ファンタジア・ロストちほーちほー",
+  "東方ダンマクカグラ ファンタジア・ロストちほー": {
+    "mapName": "東方ダンマクカグラ ファンタジア・ロストちほー",
     "rewards": [
       {
         "no": 1,
@@ -12073,6 +12957,71 @@
         "cumulative": 1200,
         "type": "フレーム",
         "name": "メトロポリスちほー10"
+      }
+    ]
+  },
+  "メトロポリスちほー11": {
+    "mapName": "メトロポリスちほー11",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "赤墨"
+      },
+      {
+        "no": 2,
+        "cumulative": 75,
+        "type": "解禁楽曲",
+        "name": "ルミネイション"
+      },
+      {
+        "no": 3,
+        "cumulative": 150,
+        "type": "つあーメンバー",
+        "name": "濡羽"
+      },
+      {
+        "no": 4,
+        "cumulative": 300,
+        "type": "解禁楽曲",
+        "name": "Flare"
+      },
+      {
+        "no": 5,
+        "cumulative": 350,
+        "type": "ネームプレート",
+        "name": "メトロポリスちほー11"
+      },
+      {
+        "no": 6,
+        "cumulative": 500,
+        "type": "つあーメンバー",
+        "name": "紫黒"
+      },
+      {
+        "no": 7,
+        "cumulative": 700,
+        "type": "解禁楽曲",
+        "name": "Asthenosphere"
+      },
+      {
+        "no": 8,
+        "cumulative": 800,
+        "type": "つあーメンバー",
+        "name": "黒姫"
+      },
+      {
+        "no": 9,
+        "cumulative": 1100,
+        "type": "パーフェクトチャレンジ楽曲",
+        "name": "Unfollow"
+      },
+      {
+        "no": 10,
+        "cumulative": 1200,
+        "type": "フレーム",
+        "name": "メトロポリスちほー11"
       }
     ]
   },
@@ -13596,6 +14545,101 @@
       }
     ]
   },
+  "魔法おうこくちほー": {
+    "mapName": "魔法おうこくちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 0,
+        "type": "つあーメンバー",
+        "name": "カナデラ"
+      },
+      {
+        "no": 2,
+        "cumulative": 25,
+        "type": "課題曲",
+        "name": "物語はここから"
+      },
+      {
+        "no": 3,
+        "cumulative": 50,
+        "type": "つあーメンバー",
+        "name": "しゃま（ミルクミルクミルク）"
+      },
+      {
+        "no": 4,
+        "cumulative": 100,
+        "type": "つあーメンバー",
+        "name": "みるく（ミルクミルクミルク）"
+      },
+      {
+        "no": 5,
+        "cumulative": 250,
+        "type": "解禁楽曲",
+        "name": "ミルクミルクミルク"
+      },
+      {
+        "no": 6,
+        "cumulative": 300,
+        "type": "ネームプレート",
+        "name": "魔法おうこくちほー"
+      },
+      {
+        "no": 7,
+        "cumulative": 350,
+        "type": "つあーメンバー",
+        "name": "亀（MissionDistortion）"
+      },
+      {
+        "no": 8,
+        "cumulative": 400,
+        "type": "つあーメンバー",
+        "name": "乙姫（MissionDistortion"
+      },
+      {
+        "no": 9,
+        "cumulative": 500,
+        "type": "解禁楽曲",
+        "name": "MissionDistortion"
+      },
+      {
+        "no": 10,
+        "cumulative": 550,
+        "type": "つあーメンバー",
+        "name": "ラズ（Dear Player 2）"
+      },
+      {
+        "no": 11,
+        "cumulative": 600,
+        "type": "つあーメンバー",
+        "name": "ソルト（Dear Player 2）"
+      },
+      {
+        "no": 12,
+        "cumulative": 650,
+        "type": "つあーメンバー",
+        "name": "シフォン（Dear Player 2）"
+      },
+      {
+        "no": 13,
+        "cumulative": 900,
+        "type": "パーフェクトチャレンジ楽曲",
+        "name": "Dear Player 2"
+      },
+      {
+        "no": 14,
+        "cumulative": 950,
+        "type": "パートナー",
+        "name": "カナデラ"
+      },
+      {
+        "no": 15,
+        "cumulative": 1000,
+        "type": "フレーム",
+        "name": "魔法おうこくちほー"
+      }
+    ]
+  },
   "しゅわーランドちほー": {
     "mapName": "しゅわーランドちほー",
     "rewards": [
@@ -13781,6 +14825,101 @@
         "cumulative": 4256,
         "type": "つあーメンバー",
         "name": "エリザビー"
+      }
+    ]
+  },
+  "まじかるちほー": {
+    "mapName": "まじかるちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 500,
+        "type": "プレゼント",
+        "name": "プレゼント×1個"
+      },
+      {
+        "no": 2,
+        "cumulative": 1500,
+        "type": "プレゼント",
+        "name": "プレゼント×1個"
+      },
+      {
+        "no": 3,
+        "cumulative": 2500,
+        "type": "プレゼント",
+        "name": "プレゼント×1個"
+      },
+      {
+        "no": 4,
+        "cumulative": 3000,
+        "type": "ネームプレート",
+        "name": "まじかるちほー*26"
+      },
+      {
+        "no": 5,
+        "cumulative": 20000,
+        "type": "フレーム",
+        "name": "まじかるちほー*27"
+      },
+      {
+        "no": 6,
+        "cumulative": 25000,
+        "type": "称号",
+        "name": "もっとPC前でクネクネしないと…"
+      },
+      {
+        "no": 7,
+        "cumulative": 30000,
+        "type": "称号",
+        "name": "リフレッシュ出社"
+      },
+      {
+        "no": 8,
+        "cumulative": 35000,
+        "type": "称号",
+        "name": "大暴れ休暇"
+      },
+      {
+        "no": 9,
+        "cumulative": 40000,
+        "type": "称号",
+        "name": "暴れたら復旧しました、まだ戦えます"
+      },
+      {
+        "no": 10,
+        "cumulative": 50000,
+        "type": "称号",
+        "name": "左手は5番"
+      },
+      {
+        "no": 11,
+        "cumulative": 60000,
+        "type": "称号",
+        "name": "とりあえずｴｲﾔで入れました　ｿｲﾔしておきました。"
+      },
+      {
+        "no": 12,
+        "cumulative": 70000,
+        "type": "称号",
+        "name": "そもそも計画して入ってます？"
+      },
+      {
+        "no": 13,
+        "cumulative": 80000,
+        "type": "称号",
+        "name": "皆様の脊髄のお陰です"
+      },
+      {
+        "no": 14,
+        "cumulative": 90000,
+        "type": "称号",
+        "name": "行かないとなれない2軒のどっちかかと。"
+      },
+      {
+        "no": 15,
+        "cumulative": 100000,
+        "type": "称号",
+        "name": "ここまで来るとMAXクネクネ"
       }
     ]
   },
@@ -16902,8 +18041,49 @@
       }
     ]
   },
-  "月面ちほー・裏月面ちほー": {
-    "mapName": "月面ちほー・裏月面ちほー",
+  "裏 月面ちほー": {
+    "mapName": "裏 月面ちほー",
+    "rewards": [
+      {
+        "no": 1,
+        "cumulative": 199,
+        "type": "つあーメンバー",
+        "name": "宇宙飛行士（Apollo）"
+      },
+      {
+        "no": 2,
+        "cumulative": 200,
+        "type": "パーフェクトチャレンジ楽曲",
+        "name": "Apollo"
+      },
+      {
+        "no": 3,
+        "cumulative": 210,
+        "type": "フレーム",
+        "name": "裏 月面ちほー その1"
+      },
+      {
+        "no": 4,
+        "cumulative": 654,
+        "type": "パーフェクトチャレンジ楽曲",
+        "name": "raputa"
+      },
+      {
+        "no": 5,
+        "cumulative": 660,
+        "type": "フレーム",
+        "name": "裏 月面ちほー その2"
+      },
+      {
+        "no": 6,
+        "cumulative": 666,
+        "type": "称号",
+        "name": "project raputa completed."
+      }
+    ]
+  },
+  "月面ちほー": {
+    "mapName": "月面ちほー",
     "rewards": [
       {
         "no": 1,
@@ -17039,7 +18219,7 @@
         "no": 1,
         "cumulative": 0,
         "type": "つあーメンバー",
-        "name": "かぐや（現実）"
+        "name": "かぐや（VR）"
       },
       {
         "no": 2,
@@ -17057,7 +18237,7 @@
         "no": 4,
         "cumulative": 75,
         "type": "つあーメンバー",
-        "name": "かぐや（VR）"
+        "name": "酒寄彩葉（VR）"
       },
       {
         "no": 5,
@@ -17069,19 +18249,19 @@
         "no": 6,
         "cumulative": 120,
         "type": "つあーメンバー",
-        "name": "酒寄彩葉（現実）"
+        "name": "帝アキラ"
       },
       {
         "no": 7,
         "cumulative": 140,
         "type": "つあーメンバー",
-        "name": "酒寄彩葉（VR）"
+        "name": "駒沢雷"
       },
       {
         "no": 8,
         "cumulative": 160,
         "type": "つあーメンバー",
-        "name": "月見ヤチヨ"
+        "name": "駒沢乃依"
       },
       {
         "no": 9,
@@ -17105,25 +18285,25 @@
         "no": 12,
         "cumulative": 250,
         "type": "つあーメンバー",
-        "name": "帝アキラ"
+        "name": "綾紬芦花"
       },
       {
         "no": 13,
         "cumulative": 270,
         "type": "つあーメンバー",
-        "name": "駒沢雷"
+        "name": "諌山真実"
       },
       {
         "no": 14,
         "cumulative": 290,
         "type": "つあーメンバー",
-        "name": "駒沢乃依"
+        "name": "かぐや（現実）"
       },
       {
         "no": 15,
         "cumulative": 310,
         "type": "つあーメンバー",
-        "name": "綾紬芦花"
+        "name": "酒寄彩葉（現実）"
       },
       {
         "no": 16,
@@ -17147,7 +18327,7 @@
         "no": 19,
         "cumulative": 400,
         "type": "つあーメンバー",
-        "name": "諌山真実"
+        "name": "月見ヤチヨ"
       },
       {
         "no": 20,
@@ -17249,160 +18429,6 @@
         "cumulative": 500,
         "type": "フレーム",
         "name": "Muse Dashちほー2 その2"
-      }
-    ]
-  },
-  "k4sen ＆ Diverse Systemちほー2": {
-    "mapName": "k4sen ＆ Diverse Systemちほー2",
-    "rewards": [
-      {
-        "no": 1,
-        "cumulative": 0,
-        "type": "つあーメンバー",
-        "name": "k4sen"
-      },
-      {
-        "no": 2,
-        "cumulative": 50,
-        "type": "課題曲",
-        "name": "All Over Again"
-      },
-      {
-        "no": 3,
-        "cumulative": 75,
-        "type": "ネームプレート",
-        "name": "k4sen ＆ Diverse Systemちほー2 その1"
-      },
-      {
-        "no": 4,
-        "cumulative": 125,
-        "type": "つあーメンバー",
-        "name": "silky6（Stream Palette 5）"
-      },
-      {
-        "no": 5,
-        "cumulative": 150,
-        "type": "つあーメンバー",
-        "name": "NENE（Stream Palette 5）"
-      },
-      {
-        "no": 6,
-        "cumulative": 200,
-        "type": "課題曲",
-        "name": "Energy"
-      },
-      {
-        "no": 7,
-        "cumulative": 225,
-        "type": "ネームプレート",
-        "name": "k4sen ＆ Diverse Systemちほー2 その2"
-      },
-      {
-        "no": 8,
-        "cumulative": 250,
-        "type": "フレーム",
-        "name": "k4sen ＆ Diverse Systemちほー2 その1"
-      },
-      {
-        "no": 9,
-        "cumulative": 275,
-        "type": "つあーメンバー",
-        "name": "silky6（Stream Palette 6）"
-      },
-      {
-        "no": 10,
-        "cumulative": 300,
-        "type": "つあーメンバー",
-        "name": "NENE（Stream Palette 6）"
-      },
-      {
-        "no": 11,
-        "cumulative": 400,
-        "type": "解禁楽曲",
-        "name": "Crossfire"
-      },
-      {
-        "no": 12,
-        "cumulative": 425,
-        "type": "ネームプレート",
-        "name": "k4sen ＆ Diverse Systemちほー2 その3"
-      },
-      {
-        "no": 13,
-        "cumulative": 550,
-        "type": "解禁楽曲",
-        "name": "RE!NCARN4T10N"
-      },
-      {
-        "no": 14,
-        "cumulative": 600,
-        "type": "フレーム",
-        "name": "k4sen ＆ Diverse Systemちほー2 その2"
-      }
-    ]
-  },
-  "GRANRODEOちほー": {
-    "mapName": "GRANRODEOちほー",
-    "rewards": [
-      {
-        "no": 1,
-        "cumulative": 0,
-        "type": "つあーメンバー",
-        "name": "KISHOW (谷山紀章)"
-      },
-      {
-        "no": 2,
-        "cumulative": 20,
-        "type": "課題曲",
-        "name": "ChaosBlue"
-      },
-      {
-        "no": 3,
-        "cumulative": 50,
-        "type": "ネームプレート",
-        "name": "GRANRODEOちほー"
-      },
-      {
-        "no": 4,
-        "cumulative": 75,
-        "type": "つあーメンバー",
-        "name": "e-ZUKA (飯塚昌明)"
-      },
-      {
-        "no": 5,
-        "cumulative": 100,
-        "type": "つあーメンバー",
-        "name": "ロジャー"
-      },
-      {
-        "no": 6,
-        "cumulative": 125,
-        "type": "つあーメンバー",
-        "name": "ジーナ"
-      },
-      {
-        "no": 7,
-        "cumulative": 150,
-        "type": "課題曲",
-        "name": "GO GO PARADISE!!"
-      },
-      {
-        "no": 8,
-        "cumulative": 175,
-        "type": "つあーメンバー",
-        "name": "カオトン"
-      },
-      {
-        "no": 9,
-        "cumulative": 225,
-        "type": "課題曲",
-        "name": "Can Do"
-      },
-      {
-        "no": 10,
-        "cumulative": 250,
-        "type": "フレーム",
-        "name": "GRANRODEOちほー"
       }
     ]
   }
